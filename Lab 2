@@ -2,12 +2,12 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Book Registration Form</title>
+    <title>Library Registration</title>
 
     <style>
         body {
             font-family: Arial, sans-serif;
-            background-color: #f2f5f9;
+            background-color: #f5f1eb;
             margin: 0;
             padding: 20px;
         }
@@ -21,15 +21,15 @@
         }
 
         h1 {
-            color: white;
-            background-color: #243b55;
             text-align: center;
+            color: white;
+            background-color: #654321;
             padding: 20px;
         }
 
         h2 {
-            color: #243b55;
-            border-bottom: 2px solid #243b55;
+            color: #654321;
+            border-bottom: 2px solid #654321;
             padding-bottom: 8px;
         }
 
@@ -39,8 +39,37 @@
             line-height: 1.6;
         }
 
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            margin-bottom: 25px;
+        }
+
+        th {
+            background-color: #654321;
+            color: white;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f5eee5;
+        }
+
+        .member-photo {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
         form {
-            background-color: #f2f5f9;
+            background-color: #f5f1eb;
             padding: 20px;
             border-radius: 8px;
         }
@@ -59,7 +88,8 @@
         }
 
         input[type="text"],
-        input[type="number"],
+        input[type="email"],
+        input[type="tel"],
         input[type="date"],
         select,
         textarea {
@@ -72,40 +102,27 @@
         }
 
         input[type="submit"] {
-            background-color: #243b55;
+            background-color: #654321;
             color: white;
             border: none;
-            cursor: pointer;
             padding: 12px 25px;
+            cursor: pointer;
         }
 
         input[type="reset"] {
             background-color: #777;
             color: white;
             border: none;
-            cursor: pointer;
             padding: 12px 25px;
-        }
-
-        input[type="submit"]:hover {
-            background-color: #456b91;
-        }
-
-        input[type="reset"]:hover {
-            background-color: #555;
+            cursor: pointer;
         }
 
         footer {
             text-align: center;
-            background-color: #243b55;
+            background-color: #654321;
             color: white;
             padding: 12px;
             margin-top: 25px;
-        }
-
-        hr {
-            margin: 25px 0;
-            border: 1px solid #ddd;
         }
 
     </style>
@@ -115,99 +132,219 @@
 
 <div class="container">
 
-    <h1>Book Registration Form</h1>
+    <h1>Library Registration</h1>
 
-    <h2>Welcome to Our Library</h2>
+    <h2>About Our Library</h2>
 
     <p>
-        Register your book by filling out the form below.
-        Please provide accurate information about the book
-        and its author.
+        Our library is a peaceful place where readers can
+        discover new ideas, explore different stories and
+        improve their knowledge. We provide a collection
+        of fiction, adventure, mystery and fantasy books
+        for people of different age groups.
     </p>
 
-    <hr>
+    <p>
+        Our goal is to develop reading habits and create
+        an environment where everyone can enjoy learning.
+        Members can register, choose their favourite books
+        and borrow them according to library rules.
+    </p>
 
-    <h2>Book Information</h2>
+    <h2>Available Fiction Books</h2>
+
+    <!-- FIRST TABLE -->
+
+    <table>
+
+        <tr>
+            <th>Book ID</th>
+            <th>Book Name</th>
+            <th>Author</th>
+            <th>Genre</th>
+            <th>Price</th>
+        </tr>
+
+        <tr>
+            <td>F101</td>
+            <td>The Silent Forest</td>
+            <td>Emma Wilson</td>
+            <td>Mystery</td>
+            <td>Rs. 450</td>
+        </tr>
+
+        <tr>
+            <td>F102</td>
+            <td>Moonlight Dreams</td>
+            <td>Daniel Brooks</td>
+            <td>Romance</td>
+            <td>Rs. 550</td>
+        </tr>
+
+        <tr>
+            <td>F103</td>
+            <td>The Lost Kingdom</td>
+            <td>Oliver James</td>
+            <td>Fantasy</td>
+            <td>Rs. 600</td>
+        </tr>
+
+        <tr>
+            <td>F104</td>
+            <td>Beyond the Stars</td>
+            <td>Sophia Miller</td>
+            <td>Science Fiction</td>
+            <td>Rs. 500</td>
+        </tr>
+
+        <tr>
+            <td>F105</td>
+            <td>Shadows of Yesterday</td>
+            <td>Lucas Martin</td>
+            <td>Thriller</td>
+            <td>Rs. 480</td>
+        </tr>
+
+    </table>
+
+    <h2>Our Registered Members</h2>
+
+    <!-- SECOND TABLE -->
+
+    <table>
+
+        <tr>
+            <th>SN</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone No</th>
+            <th>Photo</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Aarav Karki</td>
+            <td>aarav@gmail.com</td>
+            <td>9812345670</td>
+            <td>
+                <img class="member-photo"
+                src="https://randomuser.me/api/portraits/men/11.jpg"
+                alt="Aarav Karki">
+            </td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Prisha Basnet</td>
+            <td>prisha@gmail.com</td>
+            <td>9823456781</td>
+            <td>
+                <img class="member-photo"
+                src="https://randomuser.me/api/portraits/women/21.jpg"
+                alt="Prisha Basnet">
+            </td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Rohan Shrestha</td>
+            <td>rohan@gmail.com</td>
+            <td>9834567892</td>
+            <td>
+                <img class="member-photo"
+                src="https://randomuser.me/api/portraits/men/35.jpg"
+                alt="Rohan Shrestha">
+            </td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Anisha Gurung</td>
+            <td>anisha@gmail.com</td>
+            <td>9845678903</td>
+            <td>
+                <img class="member-photo"
+                src="https://randomuser.me/api/portraits/women/32.jpg"
+                alt="Anisha Gurung">
+            </td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Samir Thapa</td>
+            <td>samir@gmail.com</td>
+            <td>9856789014</td>
+            <td>
+                <img class="member-photo"
+                src="https://randomuser.me/api/portraits/men/52.jpg"
+                alt="Samir Thapa">
+            </td>
+        </tr>
+
+    </table>
+
+    <h2>New Member Registration Form</h2>
 
     <form>
 
-        <label>Book Name:</label><br>
-        <input type="text" name="bookname"
-               placeholder="Enter book name" required>
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname"
+        placeholder="Enter your name" required>
+
         <br><br>
 
-        <label>Book ID:</label><br>
-        <input type="text" name="bookid"
-               placeholder="Enter book ID" required>
+        <label>Email Address:</label><br>
+        <input type="email" name="email"
+        placeholder="Enter your email" required>
+
         <br><br>
 
-        <label>Author Name:</label><br>
-        <input type="text" name="author"
-               placeholder="Enter author name" required>
+        <label>Phone Number:</label><br>
+        <input type="tel" name="phone"
+        placeholder="Enter your phone number" required>
+
         <br><br>
 
-        <label>Publisher Name:</label><br>
-        <input type="text" name="publisher"
-               placeholder="Enter publisher name">
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+
         <br><br>
 
-        <label>Book Category:</label><br>
-        <select name="category" required>
-            <option value="">-- Select Category --</option>
-            <option>Programming</option>
-            <option>Technology</option>
-            <option>Science</option>
-            <option>Fiction</option>
-            <option>Biography</option>
-            <option>Finance</option>
-            <option>Education</option>
-            <option>Other</option>
+        <label>Choose Your Favourite Book:</label><br>
+
+        <select name="book">
+
+            <option value="">Select a Book</option>
+            <option>The Silent Forest</option>
+            <option>Moonlight Dreams</option>
+            <option>The Lost Kingdom</option>
+            <option>Beyond the Stars</option>
+            <option>Shadows of Yesterday</option>
+
         </select>
+
         <br><br>
 
-        <label>Publication Date:</label><br>
-        <input type="date" name="publicationdate">
+        <label>Date of Registration:</label><br>
+        <input type="date" name="date">
+
         <br><br>
 
-        <label>Number of Pages:</label><br>
-        <input type="number" name="pages"
-               placeholder="Enter number of pages" min="1">
+        <label>Address:</label><br>
+        <textarea name="address" rows="4"
+        placeholder="Enter your address"></textarea>
+
         <br><br>
 
-        <label>Book Price (Rs.):</label><br>
-        <input type="number" name="price"
-               placeholder="Enter book price" min="0">
+        <input type="checkbox" name="terms" required>
+        I agree to follow the library rules.
+
         <br><br>
 
-        <label>Book Language:</label><br>
-        <select name="language">
-            <option value="">-- Select Language --</option>
-            <option>English</option>
-            <option>Nepali</option>
-            <option>Hindi</option>
-            <option>Other</option>
-        </select>
-        <br><br>
-
-        <label>Book Availability:</label><br>
-        <input type="radio" name="availability"
-               value="Available"> Available
-
-        <input type="radio" name="availability"
-               value="Not Available"> Not Available
-        <br><br>
-
-        <label>Book Description:</label><br>
-        <textarea name="description" rows="4"
-                  placeholder="Enter book description"></textarea>
-        <br><br>
-
-        <input type="checkbox" name="confirm" required>
-        I confirm that the book details are correct.
-        <br><br>
-
-        <input type="submit" value="Register Book">
-        <input type="reset" value="Clear Form">
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
 
     </form>
 
@@ -215,7 +352,8 @@
 
 <footer>
     <p style="color:white;">
-        &copy; 2026 Book Registration System
+        &copy; 2026 Library Registration System.
+        All Rights Reserved.
     </p>
 </footer>
 
